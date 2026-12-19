@@ -25,7 +25,7 @@
   - **John Patrick D. Panoy** — [@johnpatrick1518](https://github.com/johnpatrick1518)
   - **Arabella N. Bayta** — [@arabyte-src](https://github.com/arabyte-src)
   - **Jasmin B. Francisco** — [@jasscs](https://github.com/jasscs)
-  - **Carl James D. Poopalaretnam** — [@Itscarl25](https://github.com/Itscrl)
+  - **Carl James D. Poopalaretnam** — [@Itscrl](https://github.com/Itscrl)
   - **Feliah Hadassah R. Salvamante** — [@pwengpong](https://github.com/pwengpong)
   - **C-jay B. Lavapie** — [@EruzaDev](https://github.com/EruzaDev)
 - **Assigned Group Project Specialization:** Real-Time Hand Gesture Recognition & Wireless Robot Control using Computer Vision (`YOLO11n-cls` + MediaPipe Hand Landmarker + ESP32 Wi-Fi HTTP API)
